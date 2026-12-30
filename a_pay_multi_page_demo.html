@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A pay — Demo Dashboard</title>
+<style>
+:root{--green:#13bf91;--dark:#159d7b;--pale:#effcf8;--ink:#252b2a;--muted:#87918e;--line:#e8ecea}
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:var(--ink);font:15px/1.4 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+.app{max-width:480px;margin:auto;min-height:100vh;padding-bottom:78px;background:#f7f8f7}
+header{background:linear-gradient(120deg,#13c99a,#0cae84);color:white;padding:20px 18px 24px;border-radius:0 0 18px 18px}
+.brand{font-size:24px;font-weight:800;letter-spacing:.3px}.sub{font-size:12px;opacity:.9;margin-top:3px}
+.notice{margin:14px 14px 10px;padding:15px;border-radius:14px;background:linear-gradient(110deg,#261515,#6f171b);color:#fff}
+.notice b{font-size:19px}.notice p{margin:5px 0 0;font-size:13px;color:#f7dede}
+.ticker{margin:10px 14px;background:white;border:1px solid var(--line);padding:11px;border-radius:12px;color:#69736f;white-space:nowrap;overflow:hidden}
+.card{background:white;border:1px solid var(--line);border-radius:16px;margin:12px 14px;padding:15px;box-shadow:0 2px 8px #00000006}
+.ratio{display:grid;grid-template-columns:1fr 1fr;background:#f1fcf8;border:2px solid #24b58d;border-radius:16px;margin:12px 14px;padding:16px;gap:12px}
+.ratio>div+div{border-left:1px solid #d4e8e0;padding-left:14px;text-align:right}.muted{color:var(--muted)}.big{font-size:23px;font-weight:800}
+.btn{border:0;border-radius:12px;background:linear-gradient(100deg,#32d59d,#0eaa7e);color:white;padding:13px 16px;font-weight:750;font-size:16px;width:100%;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#f1fcf9;border-radius:12px;padding:12px}.tile b{display:block;font-size:20px}
+.section-title{font-size:18px;font-weight:800;margin-bottom:12px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.reward{display:flex;justify-content:space-around;text-align:center;padding:12px 0}.coin{font-size:24px}
+.tabs{display:flex;gap:0;background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+.tabs button{flex:1;border:0;background:white;padding:14px 5px;font-weight:750;color:#87918e;font-size:15px}.tabs button.active{color:#159d7b;border-bottom:3px solid #159d7b}
+.package{border:1px solid var(--line);border-radius:15px;background:white;margin:10px 14px;padding:15px}
+.package .amount{font-size:18px;font-weight:800}.tag{font-size:11px;color:#c75a5a;border:1px solid #e7aaaa;padding:2px 5px;margin-left:5px}
+.demo-btn{background:#e8f8f2;color:#148e6e;border:1px solid #bce9d9;border-radius:20px;padding:8px 14px;font-weight:700}
+.table{width:100%;border-collapse:collapse;font-size:13px}.table th,.table td{padding:10px 5px;text-align:center;border-bottom:1px solid #edf0ef}.table th{color:#71807a}
+.profileline{padding:15px 2px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(480px,100%);height:68px;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;z-index:5}
+.bottom button{border:0;background:white;color:#929b97;font-size:11px;min-width:54px}.bottom button.active{color:#0db98a;font-weight:800}.bottom span{display:block;font-size:21px;margin-bottom:1px}
+.page{display:none}.page.active{display:block}.disclaimer{font-size:11px;color:#7a8580;text-align:center;padding:14px 20px}
+</style></head>
+<body><main class="app">
+<header><div class="brand">A pay</div><div class="sub">Mobile demo dashboard</div></header>
+<section id="home" class="page active">
+<div class="notice"><b>Important Notice</b><p>Demo preview only. Be alert to online fraud and never share OTPs or PINs.</p></div>
+<div class="ticker">📢 Welcome to A pay — sample dashboard preview. No real money is involved.</div>
+<div class="ratio"><div><span class="muted">Sample unit</span><div class="big">Demo points</div><div class="muted">Not convertible to cash</div></div><div><span class="muted">Demo status</span><div class="big">Preview</div><div class="muted">No payment facility</div></div></div>
+<div class="card"><div class="muted">Payment setup</div><button class="btn" onclick="alert('Demo only: UPI and QR payments are disabled.')">UPI setup (disabled)</button><p class="muted" style="font-size:12px">This sample website does not collect payments.</p></div>
+<div class="card"><div class="section-title">Overview</div><div class="grid">
+<div class="tile"><span class="muted">Demo balance</span><b>2,417 pts</b></div><div class="tile"><span class="muted">Activity today</span><b>16</b></div>
+<div class="tile"><span class="muted">Sample credits</span><b>384 pts</b></div><div class="tile"><span class="muted">Team members</span><b>0</b></div>
+<div class="tile"><span class="muted">Activity score</span><b>161</b></div><div class="tile"><span class="muted">Bonus points</span><b>0</b></div></div>
+<p class="muted" style="margin:15px 0 5px">Demo progress</p><div style="height:12px;background:#e6eeea;border-radius:20px;overflow:hidden"><div style="width:72%;height:100%;background:#77e66c;border-radius:20px"></div></div></div>
+<div class="card"><div class="section-title">Rewards preview</div><div class="reward"><div><div class="coin">🟡</div><b>10</b><div class="muted">points</div></div><div><div class="coin">🟡</div><b>20</b><div class="muted">points</div></div><div><div class="coin">🟡</div><b>50</b><div class="muted">points</div></div><div><div class="coin">🟡</div><b>100</b><div class="muted">points</div></div></div></div>
+</section>
+<section id="deposit" class="page"><div class="tabs"><button class="active">BANK (DEMO)</button><button>USDT (DISABLED)</button></div>
+<div class="card"><div class="row"><b>Sample account balance</b><b>2,417 pts</b></div><div class="grid" style="margin-top:14px"><div class="tile">Total sample credits<b>12,174</b></div><div class="tile">Today sample activity<b>384</b></div></div><p class="muted">No deposits, purchases, transfers or withdrawals are available.</p></div>
+<div class="package"><div class="row"><span class="amount">Starter — 100–200 points</span><span class="muted">Preview</span></div><p class="muted">Example card layout only. No return or income is offered.</p><button class="demo-btn" onclick="alert('Purchases are disabled in this demo.')">Preview only</button></div>
+<div class="package"><div class="row"><span class="amount">Standard — 200–500 points</span><span class="muted">Preview</span></div><p class="muted">Sample content for visual testing.</p><button class="demo-btn" onclick="alert('Purchases are disabled in this demo.')">Preview only</button></div>
+<div class="package"><div class="row"><span class="amount">Premium — 500–1,000 points</span><span class="muted">Preview</span></div><p class="muted">No real money or investment features.</p><button class="demo-btn" onclick="alert('Purchases are disabled in this demo.')">Preview only</button></div>
+</section>
+<section id="tools" class="page"><header style="border-radius:0"><div class="brand">Tools</div><div class="sub">Demo utilities</div></header>
+<div class="card"><div class="section-title">Connected services</div><div class="profileline"><span>UPI / PhonePe</span><b class="muted">Not connected</b></div><div class="profileline"><span>Bank transfer</span><b class="muted">Disabled</b></div><div class="profileline"><span>QR payments</span><b class="muted">Disabled</b></div><button class="btn" onclick="alert('External payment services are not connected.')">Add service (disabled)</button></div></section>
+<section id="teams" class="page"><div class="card"><div class="section-title">Teams overview</div><div class="grid"><div class="tile">Sample members<b>0</b></div><div class="tile">Team activity<b>0</b></div><div class="tile">Demo points<b>0</b></div><div class="tile">New members<b>0</b></div></div></div>
+<div class="card"><div class="section-title">Team data</div><table class="table"><tr><th>Period</th><th>Members</th><th>Activity</th></tr><tr><td>Today</td><td>0</td><td>0</td></tr><tr><td>Weekly</td><td>0</td><td>0</td></tr><tr><td>Monthly</td><td>0</td><td>0</td></tr></table></div>
+<div class="card"><div class="section-title">Share demo invite</div><p class="muted">Referral rewards and recruitment are not enabled.</p><button class="demo-btn" onclick="alert('Demo invite sharing is disabled.')">Share disabled</button></div></section>
+<section id="assets" class="page"><div class="card"><div class="row"><b>Demo profile</b><span class="muted">Guest</span></div><div class="profileline"><span>Demo balance</span><b>2,417 pts</b></div><div class="profileline"><span>Sample activity</span><b>548 pts</b></div><div class="profileline"><span>Payment history</span><b class="muted">Not available</b></div><div class="profileline"><span>Language</span><b>English</b></div><div class="profileline"><span>Security</span><b class="muted">Demo only</b></div></div>
+<div class="card"><div class="section-title">Common functions</div><div class="grid"><div class="tile">🎁<b>Rewards</b></div><div class="tile">📄<b>Activity log</b></div><div class="tile">🧾<b>Demo records</b></div><div class="tile">📘<b>Help</b></div></div></div></section>
+<p class="disclaimer">A pay is a non-financial UI prototype. All figures are fictional demo points. No UPI, bank, crypto, deposit, withdrawal, investment, or earning service is connected.</p>
+<nav class="bottom">
+<button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="deposit"><span>₹</span>Deposit</button><button data-page="tools"><span>＋</span>Tools</button><button data-page="teams"><span>♧</span>Teams</button><button data-page="assets"><span>◯</span>Assets</button>
+</nav></main>
+<script>
+document.querySelectorAll('.bottom button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.bottom button').forEach(x=>x.classList.remove('active'));
+ document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+ b.classList.add('active');document.getElementById(b.dataset.page).classList.add('active');window.scrollTo(0,0);
+}));
+</script></body></html>
